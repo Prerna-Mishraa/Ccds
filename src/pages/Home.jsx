@@ -10,7 +10,6 @@ import lobbyImg from '../assets/home/ccdshome.JPEG';
 import colonThumb from '../assets/service/colon/angel-of-water-treatment-room-2-1.jpg';
 import ionThumb from '../assets/service/Ionfoot/foot.png';
 import bioThumb from '../assets/service/Biocharger/bio.png';
-import ccdcLogo from '../assets/logo/ccdclogo.png';
 import academyLogo from '../assets/academy/Colonic_Academy_Logo.png';
 import updatedFacilityTour from '../assets/video/updated_facility_tour.mp4';
 

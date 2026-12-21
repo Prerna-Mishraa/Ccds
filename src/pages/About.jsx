@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import lisa from '../assets/Lisamain.png';
 import kimberly from '../assets/kimberly.jpeg';
-import aboutHeroLogo from '../assets/logo/ccdclogo.png';
+import aboutHeroLogo from '../assets/logo/colorado_colonics_logo_clean.svg';
 import iactLogo from '../assets/about/icact_logo.png';
 
 /* ─────────────────────────────────────────
