@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, ChevronRight } from 'lucide-react';
 import { siteContent } from '../../data/content';
+import headerLogo from '../../assets/logo/colorado_colonics_logo_clean.svg';
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -54,31 +55,39 @@ const Header = () => {
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
           isScrolled || !isHome
             ? 'bg-white/95 backdrop-blur-xl shadow-xs border-b border-[#E2EEEC]/80 py-2 sm:py-2.5'
-            : 'header-transparent-desktop max-md:bg-white/95 max-md:backdrop-blur-xl max-md:border-b max-md:border-[#E2EEEC]/60 md:bg-transparent md:border-transparent md:shadow-none py-2.5 md:py-3.5'
+            : 'header-transparent-desktop max-lg:bg-white/95 max-lg:backdrop-blur-xl max-lg:border-b max-lg:border-[#E2EEEC]/60 lg:bg-transparent lg:border-transparent lg:shadow-none py-2.5 lg:py-3.5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="relative flex items-center justify-between h-12 sm:h-14">
 
             {/* ── Left Slot: Company Name Text ── */}
-            <div className="flex items-center min-w-0 sm:min-w-[180px]">
+            <div className="flex items-center min-w-0 lg:min-w-[180px]">
               <Link
                 to="/"
                 className={`flex items-center group transition-all duration-300 origin-left ${
                   showHeaderTextDesktop
                     ? 'opacity-100 visible translate-y-0'
-                    : 'max-md:opacity-100 max-md:visible max-md:translate-y-0 md:opacity-0 md:invisible md:-translate-y-1 md:pointer-events-none'
+                    : 'max-lg:opacity-100 max-lg:visible max-lg:translate-y-0 lg:opacity-0 lg:invisible lg:-translate-y-1 lg:pointer-events-none'
                 }`}
                 aria-label="Colorado Colonics Home"
               >
-                <span className="font-serif text-[17px] sm:text-[19px] font-bold tracking-tight text-[#050F2C] transition-colors group-hover:text-[#38838A] whitespace-nowrap">
-                  Colorado <span className="font-serif text-[#38838A] font-semibold">Colonics</span>
+                <span className="inline-flex items-center gap-2">
+                  <img
+                    src={headerLogo}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-9 sm:h-10 w-auto object-contain flex-shrink-0"
+                  />
+                  <span className="font-serif text-[17px] sm:text-[19px] font-bold tracking-tight text-[#050F2C] transition-colors group-hover:text-[#38838A] whitespace-nowrap">
+                    Colorado <span className="font-serif text-[#38838A] font-semibold">Colonics</span>
+                  </span>
                 </span>
               </Link>
             </div>
 
             {/* ── Center Slot: Mathematically Centered Nav Pills (Desktop) ── */}
-            <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center pointer-events-auto">
+            <div className="hidden lg:flex lg:static lg:translate-x-0 xl:absolute xl:left-1/2 xl:-translate-x-1/2 items-center pointer-events-auto">
               <nav
                 className={`flex items-center gap-1 p-1 rounded-full transition-all duration-300 ${
                   isScrolled
@@ -91,7 +100,7 @@ const Header = () => {
                   <Link
                     key={link.path}
                     to={link.path}
-                    className={`px-3.5 py-1.5 rounded-full text-[13px] font-semibold transition-all duration-200 ${
+                    className={`px-2.5 xl:px-3.5 py-1.5 rounded-full text-[13px] font-semibold transition-all duration-200 whitespace-nowrap ${
                       isActive(link.path)
                         ? 'bg-[#050F2C] text-white shadow-xs'
                         : 'text-[#050F2C]/75 hover:text-[#050F2C] hover:bg-black/5'
@@ -104,10 +113,10 @@ const Header = () => {
             </div>
 
             {/* ── Right Slot: Desktop CTAs ── */}
-            <div className="hidden md:flex items-center gap-3 sm:min-w-[140px] justify-end">
+            <div className="hidden lg:flex items-center gap-3 lg:min-w-[120px] xl:min-w-[140px] justify-end">
               <a
                 href={siteContent.business.phoneLink}
-                className="flex items-center gap-1.5 text-xs font-semibold text-[#050F2C]/80 hover:text-[#050F2C] transition-colors py-1.5 px-2 rounded-lg hover:bg-black/5"
+                className="hidden xl:flex items-center gap-1.5 text-xs font-semibold text-[#050F2C]/80 hover:text-[#050F2C] transition-colors py-1.5 px-2 rounded-lg hover:bg-black/5 whitespace-nowrap"
               >
                 <Phone className="w-3.5 h-3.5 text-[#38838A]" />
                 {siteContent.business.phone}
@@ -125,10 +134,10 @@ const Header = () => {
               </a>
             </div>
 
-            {/* ── Mobile Hamburger Toggle ── */}
+            {/* ── Mobile / Tablet Hamburger Toggle ── */}
             <button
               onClick={() => setIsMobileMenuOpen(true)}
-              className="md:hidden p-2 rounded-xl border bg-white border-slate-200 text-[#050F2C] shadow-2xs hover:bg-slate-50 transition-colors ml-auto flex items-center justify-center"
+              className="lg:hidden p-2 rounded-xl border bg-white border-slate-200 text-[#050F2C] shadow-2xs hover:bg-slate-50 transition-colors ml-auto flex items-center justify-center"
               aria-label="Open menu"
               aria-expanded={isMobileMenuOpen}
             >
@@ -140,7 +149,7 @@ const Header = () => {
 
       {/* ── Fullscreen Modern Mobile Menu Overlay ── */}
       <div
-        className={`fixed inset-0 z-50 md:hidden bg-[#FAFDFD] flex flex-col justify-between transition-all duration-300 ${
+        className={`fixed inset-0 z-50 lg:hidden bg-[#FAFDFD] flex flex-col justify-between transition-all duration-300 ${
           isMobileMenuOpen
             ? 'opacity-100 pointer-events-auto visible translate-y-0'
             : 'opacity-0 pointer-events-none invisible -translate-y-2'
@@ -152,9 +161,15 @@ const Header = () => {
           <Link
             to="/"
             onClick={() => setIsMobileMenuOpen(false)}
-            className="font-serif text-[18px] font-bold text-[#050F2C]"
+            className="inline-flex items-center gap-2 font-serif text-[18px] font-bold text-[#050F2C]"
           >
-            Colorado <span className="text-[#38838A] font-semibold">Colonics</span>
+            <img
+              src={headerLogo}
+              alt=""
+              aria-hidden="true"
+              className="h-9 w-auto object-contain flex-shrink-0"
+            />
+            <span>Colorado <span className="text-[#38838A] font-semibold">Colonics</span></span>
           </Link>
           <button
             onClick={() => setIsMobileMenuOpen(false)}

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, ArrowUpRight, ShieldCheck, FileText } from 'lucide-react';
 import { siteContent } from '../../data/content';
-import logo from '../../assets/logo/ccdclogo.png';
+import logo from '../../assets/logo/colorado_colonics_logo_clean.svg';
 
 const Footer = () => {
   const hours = siteContent.hours;
@@ -40,8 +40,8 @@ const Footer = () => {
             <div className="w-full flex flex-col items-start space-y-3">
               <img
                 src={logo}
-                alt="CCDC"
-                className="h-16 sm:h-20 w-auto object-contain brightness-110 drop-shadow-md"
+                alt="Colorado Colonics Detox Center"
+                className="h-24 sm:h-28 lg:h-32 w-auto object-contain brightness-110 drop-shadow-md"
               />
               <p className="text-blue-pale/80 font-medium text-sm tracking-wide">
                 {siteContent.business.tagline}

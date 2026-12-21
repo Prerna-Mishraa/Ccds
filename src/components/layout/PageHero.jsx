@@ -116,8 +116,7 @@ const PageHero = ({ label, title, subtitle, image, bgPosition, bgSize, imageOpac
                 <img
                   src={heroLogo}
                   alt={heroLogoAlt || 'Colorado Colonics Logo'}
-                  className="w-64 sm:w-72 md:w-80 lg:w-[340px] h-auto object-contain relative z-10 transition-transform duration-300 hover:scale-105"
-                  style={{ mixBlendMode: 'multiply' }}
+                  className="w-52 sm:w-60 md:w-64 lg:w-72 xl:w-80 h-auto object-contain relative z-10 transition-transform duration-300 hover:scale-105 drop-shadow-sm"
                 />
               </div>
             </div>

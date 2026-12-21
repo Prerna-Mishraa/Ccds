@@ -7,7 +7,7 @@ import roomImg2 from '../../assets/service/colon/closed-system-1.jpg';
 import facilityTourVideo from '../../assets/video/ccdc_walk_through_816.mp4';
 import updatedFacilityTour from '../../assets/video/updated_facility_tour.mp4';
 import openSystemVideo from '../../assets/video/open_system.mp4';
-import ccdcLogo from '../../assets/logo/ccdclogo.png';
+import ccdcLogo from '../../assets/logo/colorado_colonics_logo_clean.svg';
 import { siteContent } from '../../data/content';
 
 const TOUR_VIDEOS = [
@@ -73,18 +73,18 @@ const OfficeTourVideo = () => {
   const activeVideo = activeTourIndex !== null ? TOUR_VIDEOS[activeTourIndex] : null;
 
   return (
-    <section className="relative overflow-hidden pt-32 sm:pt-36 lg:pt-38 pb-20 sm:pb-24 bg-gradient-to-b from-[#F5F9F8] via-[#FAF9F5] to-white border-b border-[#050F2C]/6">
+    <section className="relative overflow-hidden pt-24 sm:pt-28 lg:pt-38 pb-20 sm:pb-24 bg-gradient-to-b from-[#F5F9F8] via-[#FAF9F5] to-white border-b border-[#050F2C]/6">
       {/* ── Top-Left Logo for Desktop (Prominent Hero Sizing) ── */}
-      <div className="hidden md:block absolute top-6 sm:top-7 md:top-8 lg:top-9 left-2 sm:left-3 md:left-4 z-30">
+      <div className="hidden lg:block absolute top-6 xl:top-7 left-6 xl:left-10 z-30">
         <Link
           to="/"
-          className="inline-flex items-center origin-left -ml-8 sm:-ml-12 md:-ml-14 lg:-ml-16"
+          className="inline-flex items-center"
           aria-label="Colorado Colonics Home"
         >
           <img
             src={ccdcLogo}
             alt="Colorado Colonics Detox Center"
-            className="h-20 sm:h-24 md:h-28 lg:h-32 w-auto object-contain transform scale-125 sm:scale-135 md:scale-145 origin-left drop-shadow-sm"
+            className="h-36 xl:h-48 w-auto object-contain drop-shadow-sm"
           />
         </Link>
       </div>
@@ -96,6 +96,15 @@ const OfficeTourVideo = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* ── Header Introduction ── */}
         <div className="text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+          {/* Mobile / Tablet Hero Logo */}
+          <div className="flex justify-center lg:hidden mb-6">
+            <img
+              src={ccdcLogo}
+              alt="Colorado Colonics Detox Center"
+              className="h-28 sm:h-36 w-auto object-contain drop-shadow-sm"
+            />
+          </div>
+
           {/* Eyebrow Pill */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-[#38838A]/25 shadow-2xs text-[#38838A] text-xs font-bold uppercase tracking-widest mb-5 backdrop-blur-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-[#38838A]" />
